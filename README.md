@@ -59,12 +59,21 @@ PROCEDURE
  Type your code in New Editor 
  Save the file 
 # TABULATION
+<img width="1600" height="1003" alt="WhatsApp Image 2026-12-23 at 11 47 34 AM" src="https://github.com/user-attachments/assets/6f1beb09-0b25-41c7-8cb4-f675c893040c" />
 
 # CALCULATION
+<img width="1600" height="1529" alt="WhatsApp Image 2026-12-23 at 11 47 49 AM" src="https://github.com/user-attachments/assets/b5c0b1a9-a8fc-4e3c-9cc6-6610a5140f10" />
+
 
 # MODEL GRAPH 
+<img width="1600" height="1485" alt="WhatsApp Image 2026-12-23 at 11 49 16 AM" src="https://github.com/user-attachments/assets/4b7a6beb-edf0-43bf-8d41-3ad5b3abf06d" />
+
+# OUTPUT
+<img width="1600" height="981" alt="image" src="https://github.com/user-attachments/assets/8cd44413-b8de-4fa6-a9f6-f0296d5453a6" />
+
 
 # RESULT
+<img width="1600" height="734" alt="WhatsApp Image 2026-12-23 at 11 49 35 AM" src="https://github.com/user-attachments/assets/089f4fe8-0f48-428d-be6e-2b0601a23d5e" />
 
 
 
